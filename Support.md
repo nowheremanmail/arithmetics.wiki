@@ -41,3 +41,11 @@ purchases and no subscription.
 statistics and history are stored only inside the app.
 
 **Which devices?** iPhone and iPad, iOS 18.2 or later.
+
+## Supporting the app
+
+The app is free and always will be: no adverts, no in-app purchases, no subscription.
+If you would like to help keep it maintained, you can donate — it is entirely
+optional, and it changes nothing about the app.
+
+[![Donate with PayPal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/donate/?hosted_button_id=W48JKCX5UXTBN "PayPal - The safer, easier way to pay online!")

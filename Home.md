@@ -80,3 +80,14 @@ Spanish, Swedish, Thai, Turkish and Vietnamese.
 
 Found a translation that reads badly? Please [tell us](Support) — corrections are
 welcome and easy to apply.
+
+## Support
+
+Something not working, or a question? See the [Support](Support) page, or write to
+**info@nowhereman.eu**.
+
+The app is free, with no adverts and nothing to buy inside it. If it has been useful
+to your family and you would like to help keep it maintained, a donation is very
+welcome — and entirely optional.
+
+[![Donate with PayPal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/donate/?hosted_button_id=W48JKCX5UXTBN "PayPal - The safer, easier way to pay online!")
